@@ -7,55 +7,55 @@ MinVakt er en webapplikasjon utviklet til Trondheim Kommune. Det er et system me
 
 ### User stories
 
-Som bruker 
-Ønsker jeg å logge inn
-Slik at jeg kan få tilgang til systemets funksjonalitet
-Scenario: Logge inn for funksjonalitet
-Gitt at jeg har en bruker registrert i systemet 
-Når jeg trykker på logg inn 
-Så skal bli videresendt til oversikt over vakter
-Og få en feilmelding om e-post eller passord er feil
+**Som bruker**  
+**Ønsker jeg å logge inn**  
+**Slik at jeg kan få tilgang til systemets funksjonalitet**   
+Scenario: Logge inn for funksjonalitet  
+Gitt at jeg har en bruker registrert i systemet   
+Når jeg trykker på logg inn   
+Så skal bli videresendt til oversikt over vakter  
+Og få en feilmelding om e-post eller passord er feil  
 
 
-Som bruker
-Ønsker jeg å sjekke se mine egne vakter
-Slik at jeg kan se når jeg skal jobbe
-Scenario: sjekke egne vakter
-Gitt at jeg er logget inn 
-Og er en bruker av systemet
-Når du har logget inn 
-Så kommer du direkte til en kalender med oversikt over egne vakter
-Og hvilke dager du skal jobbe
+**Som bruker**  
+**Ønsker jeg å sjekke se mine egne vakter**  
+**Slik at jeg kan se når jeg skal jobbe**   
+Scenario: sjekke egne vakter  
+Gitt at jeg er logget inn   
+Og er en bruker av systemet  
+Når du har logget inn   
+Så kommer du direkte til en kalender med oversikt over egne vakter  
+Og hvilke dager du skal jobbe  
 
-Som bruker
-Ønsker jeg å få oversikt dagens vakter
-Slik at jeg kan se hvem som er på vakt
-Scenario: Sjekke vaktfordeling
-Gitt at jeg er logget inn
-Og og en bruker i systemet
-Når jeg trykker på den aktuelle dagen
-Så blir jeg sendt til et vindu med liste over ansatte på jobb
+**Som bruker**  
+**Ønsker jeg å få oversikt dagens vakter**  
+**Slik at jeg kan se hvem som er på vakt**  
+Scenario: Sjekke vaktfordeling  
+Gitt at jeg er logget inn  
+Og og en bruker i systemet  
+Når jeg trykker på den aktuelle dagen  
+Så blir jeg sendt til et vindu med liste over ansatte på jobb  
 
-Som bruker
-Ønsker jeg å sette min vakt som ledig
-Slik at andre ansatte kan ta den 
-Scenario: Sette en egen vakt som ledig for andre
-Gitt at jeg er logget inn
-Og og en bruker i systemet
-Når jeg klipper på en valgt dag 
-Så får jeg opp info om vakt og mulighet til å sette vakten som ledig
-Og da kan andre ansatte velge den aktuelle vakten
+**Som bruker**  
+**Ønsker jeg å sette min vakt som ledig**  
+**Slik at andre ansatte kan ta den**  
+Scenario: Sette en egen vakt som ledig for andre  
+Gitt at jeg er logget inn  
+Og og en bruker i systemet  
+Når jeg klipper på en valgt dag   
+Så får jeg opp info om vakt og mulighet til å sette vakten som ledig  
+Og da kan andre ansatte velge den aktuelle vakten  
 
-Som bruker
-Ønsker jeg å se hvilke vakter som er ledig
-Slik at jeg kan sette meg opp på flere vakter
-Scenario: Se oversikt over ledig vakter
-Gitt at jeg er logget inn
-Og og en bruker i systemet
-Når jeg klipper på “Ledig Vakter” i navigasjons menyen 
-Så får jeg en oversikt over alle ledige vakter 
-Og der kan jeg sette opp ønsket om å ta den
-Og så er det opp til Administrasjonen til å godkjenne byttet
+**Som bruker**  
+**Ønsker jeg å se hvilke vakter som er ledig**  
+**Slik at jeg kan sette meg opp på flere vakter**  
+Scenario: Se oversikt over ledig vakter  
+Gitt at jeg er logget inn  
+Og og en bruke  i systemet  
+Når jeg klikker på “Ledig Vakter” i navigasjons menyen   
+Så får jeg en oversikt over alle ledige vakter   
+Og der kan jeg sette opp ønsket om å ta den  
+Og så er det opp til Administrasjonen til å godkjenne byttet   
 
 
 # Brukertester/konseptuelle modeller
