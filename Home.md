@@ -1,0 +1,108 @@
+# Introduksjon
+MinVakt er en webapplikasjon utviklet til Trondheim Kommune. Det er et system med oversikt over vaktlister, tilgjengelighet og oversikt. Løsningen inneholder også muligheten for å bytte vakter.
+
+
+# Krav
+### [Domenemodell](https://drive.google.com/open?id=0B7y3Ey5oRppKck5DNVZvWFB4dGc)
+
+### User stories
+
+Som bruker 
+Ønsker jeg å logge inn
+Slik at jeg kan få tilgang til systemets funksjonalitet
+Scenario: Logge inn for funksjonalitet
+Gitt at jeg har en bruker registrert i systemet 
+Når jeg trykker på logg inn 
+Så skal bli videresendt til oversikt over vakter
+Og få en feilmelding om e-post eller passord er feil
+
+
+Som bruker
+Ønsker jeg å sjekke se mine egne vakter
+Slik at jeg kan se når jeg skal jobbe
+Scenario: sjekke egne vakter
+Gitt at jeg er logget inn 
+Og er en bruker av systemet
+Når du har logget inn 
+Så kommer du direkte til en kalender med oversikt over egne vakter
+Og hvilke dager du skal jobbe
+
+Som bruker
+Ønsker jeg å få oversikt dagens vakter
+Slik at jeg kan se hvem som er på vakt
+Scenario: Sjekke vaktfordeling
+Gitt at jeg er logget inn
+Og og en bruker i systemet
+Når jeg trykker på den aktuelle dagen
+Så blir jeg sendt til et vindu med liste over ansatte på jobb
+
+Som bruker
+Ønsker jeg å sette min vakt som ledig
+Slik at andre ansatte kan ta den 
+Scenario: Sette en egen vakt som ledig for andre
+Gitt at jeg er logget inn
+Og og en bruker i systemet
+Når jeg klipper på en valgt dag 
+Så får jeg opp info om vakt og mulighet til å sette vakten som ledig
+Og da kan andre ansatte velge den aktuelle vakten
+
+Som bruker
+Ønsker jeg å se hvilke vakter som er ledig
+Slik at jeg kan sette meg opp på flere vakter
+Scenario: Se oversikt over ledig vakter
+Gitt at jeg er logget inn
+Og og en bruker i systemet
+Når jeg klipper på “Ledig Vakter” i navigasjons menyen 
+Så får jeg en oversikt over alle ledige vakter 
+Og der kan jeg sette opp ønsket om å ta den
+Og så er det opp til Administrasjonen til å godkjenne byttet
+
+
+# Brukertester/konseptuelle modeller
+Beskriv brukertester som er foretatt og eventuelle konseptuelle modeller for brukergrensesnitt som
+er brukt.
+
+
+# Systemdokumentasjon
+
+### Arkitektur
+
+### Prosjektstruktur
+
+### [Klassediagram](https://drive.google.com/open?id=0B7y3Ey5oRppKOUN5eWJmUUVSajA)
+
+### Server-tjenester
+SessionService
+@POST - localhost:8080/MinVakt/html/login.html
+* Innlogging
+* UserService
+
+@GET - localhost:8080/MinVakt/rest/users/{email}
+* Henter ut brukerinformasjon
+@PUT - localhost:8080/MinVakt/rest/users
+* Oppdaterer brukerinformasjon
+
+@POST - localhost:8080/MinVakt/rest/users
+* Oppretter en ny bruker
+
+ShiftService
+@GET - localhost:8080/MinVakt/rest/shifts
+* /{shiftId} Henter ut skiftinformasjon om et enkelt skift
+* /{userId} Henter ut skiftinformasjon til en bestemt ansatt
+* /{startTime}/{endTime} Henter ut skiftinformasjon til alle skift i en bestemt periode
+
+@PUT - localhost:8080/MinVakt/rest/shifts
+* Oppdaterer skiftinformasjon
+
+@POST - localhost:8080/MinVakt/rest/shifts
+* Oppretter et nytt skift 
+
+### [Databasemodell](https://drive.google.com/open?id=0ByE4DKkjhdsvMDl6Qks4YkJhM1U)
+
+### Dokumentasjon av kildekode
+
+### Installasjon og kjøring
+
+### Kontinuerlig integrasjon og testing
+
+### Sikkerhet
