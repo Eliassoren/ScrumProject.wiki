@@ -137,9 +137,14 @@ ShiftService
 * Last ned [Maven](https://maven.apache.org/download.cgi) . Dette kreves for å kjøre serveren.
 * Følg [instalasjonsveiledningen](https://maven.apache.org/install.html)** 
 * Gå til en mappe i mappestukturen på pc-en din, der du ønsker å laste ned de nødvendige filene for kjøring.
-* Høyreklikk der du ønsker å laste ned filer og velg "Git basch here", eventuelt naviger dit i en terminal/skall.
-* Skriv inn kommandoen i skallet: `git clone git@github.com:Eliassoren/ScrumProject.git`    
-
+* Høyreklikk der du ønsker å laste ned filer og velg "Git bash here", eventuelt naviger dit i en terminal/skall.
+* Skriv inn kommandoen i skallet: `git clone git@github.com:Eliassoren/ScrumProject.git`
+* Legg til filen config.properties i `MinVakt/src/main/resources`
+* Åpne filen og legg til brukernavn og passord som beskrevet i innleveringen.
+* Etter at mappa har blitt klonet/nedlastet skriv inn kommandoen `cd ScrumProject/Minvakt` i komandoskallet
+* Skriv inn `mvn tomcat:run` i komandoskallet.
+* Hvis alt gikk bra skal du få en del tekst, der siste linje viser `INFO: Starting Coyote HTTP/1.1 on http-8080`
+* Da skal serveren være opp å kjøre og du kan nå bruke nettsiden.
 
 ### Kontinuerlig integrasjon og testing
 
