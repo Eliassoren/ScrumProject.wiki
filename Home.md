@@ -66,7 +66,7 @@ er brukt.
 # Systemdokumentasjon
 
 ### Arkitektur
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/bXHOh"><a href="//imgur.com/bXHOh"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![](http://imgur.com/a/bXHOh)
 
 ### Prosjektstruktur
 
