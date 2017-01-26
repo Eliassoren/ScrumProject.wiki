@@ -138,7 +138,7 @@ ShiftService
 * Følg [instalasjonsveiledningen](https://maven.apache.org/install.html)** 
 * Gå til en mappe i mappestukturen på pc-en din, der du ønsker å laste ned de nødvendige filene for kjøring.
 * Høyreklikk der du ønsker å laste ned filer og velg "Git basch here", eventuelt naviger dit i en terminal/skall.
-* Skriv inn kommandoen i skallet:    git clone git@github.com:Eliassoren/ScrumProject.git    
+* Skriv inn kommandoen i skallet: `git clone git@github.com:Eliassoren/ScrumProject.git`    
 
 
 ### Kontinuerlig integrasjon og testing
