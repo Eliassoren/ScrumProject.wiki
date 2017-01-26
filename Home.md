@@ -125,7 +125,9 @@ ShiftService
 @POST - localhost:8080/MinVakt/rest/shifts
 * Oppretter et nytt skift 
 
-### [Databasemodell](https://drive.google.com/open?id=0ByE4DKkjhdsvMDl6Qks4YkJhM1U)
+### [Databasemodell]
+
+
 
 ### Dokumentasjon av kildekode
 
