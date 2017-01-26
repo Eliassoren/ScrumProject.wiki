@@ -101,14 +101,15 @@ Under prosjektet ble Maven sin mappestruktur benyttet. Under finner du en liste 
 
 ### Server-tjenester
 
-LoginService
+**LoginService**  
 * @POST - localhost:8080/MinVakt/rest  
      * **/login** - Innlogging  
      * **/lostpassword** - Glemt passord  
      * **/checktoken** - Sjekker token  
 
 
-UserService
+
+**UserService**  
 * @GET - localhost:8080/MinVakt/rest/users  
      * **/id/{id}** - Henter ut brukerinformasjon ved hjelp av id  
      * **/{email}** - Henter ut brukerinformasjon ved hjelp av epost  
@@ -127,7 +128,8 @@ UserService
      * **/overtime/{from}/{to}** - Setter overtid for en gitt periode  
 
 
-ShiftService  
+
+**ShiftService**    
 * @GET - localhost:8080/MinVakt/rest/shifts  
      * **/{shiftId}** - Henter ut skiftinformasjon om et enkelt skift  
      * **/{startTime}/{endTime}/{userId}** - Henter ut skiftinformasjon til en bestemt ansatt for en gitt periode  
