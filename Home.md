@@ -70,6 +70,21 @@ er brukt.
 ![](https://i.gyazo.com/afe32c0f40b7f91e1fa26a63634f66ff.png)
 
 ### Prosjektstruktur
+Under prosjektet ble Maven sin mappestruktur benyttet. Under finner du en liste av de viktigste rammeverkene og biblotekene som ble benyttet samt en skjermdump av mappestrukturen.
+
+**Biblioteker/Rammeverk**
+* Maven
+* java.util.*
+* java.sql.*
+* jersey
+* junit
+* mokito
+* mysql-connector
+* javax.mail
+* jquery
+* jquery ui
+* glassfish/tomcat
+* jax-rs
 ![](https://i.gyazo.com/38c4efde93aa2966dd4959db4758f3fb.png)
 
 
@@ -78,19 +93,6 @@ er brukt.
 
 ![](https://i.gyazo.com/c8d19e196438e237b245cca411466e85.png)
 
-**Biblioteker/Rammeverk**
-Maven
-java.util.*
-java.sql.*
-jersey
-junit
-mokito
-mysql-connector
-javax.mail
-jquery
-jquery ui
-glassfish/tomcat
-jax-rs
 
 
 
