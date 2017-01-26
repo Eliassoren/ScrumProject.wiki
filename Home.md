@@ -133,12 +133,12 @@ ShiftService
 
 ### Installasjon og kjøring
 
-*Last ned og installer [GIT](https://git-scm.com/downloads) . Dette kreves for å laste ned prosjektet
-*Last ned [Maven](https://maven.apache.org/download.cgi) . Dette kreves for å kjøre serveren.
-*Følg [instalasjonsveiledningen](https://maven.apache.org/install.html)** 
-*Gå til en mappe i mappestukturen på pc-en din, der du ønsker å laste ned de nødvendige filene for kjøring.
-*Høyreklikk der du ønsker å laste ned filer og velg "Git basch here", eventuelt naviger dit i en terminal/skall.
-*Skriv inn kommandoen i skallet:    git clone git@github.com:Eliassoren/ScrumProject.git    
+* Last ned og installer [GIT](https://git-scm.com/downloads) . Dette kreves for å laste ned prosjektet
+* Last ned [Maven](https://maven.apache.org/download.cgi) . Dette kreves for å kjøre serveren.
+* Følg [instalasjonsveiledningen](https://maven.apache.org/install.html)** 
+* Gå til en mappe i mappestukturen på pc-en din, der du ønsker å laste ned de nødvendige filene for kjøring.
+* Høyreklikk der du ønsker å laste ned filer og velg "Git basch here", eventuelt naviger dit i en terminal/skall.
+* Skriv inn kommandoen i skallet:    git clone git@github.com:Eliassoren/ScrumProject.git    
 
 
 ### Kontinuerlig integrasjon og testing
