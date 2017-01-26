@@ -219,7 +219,7 @@ Status på siste versjon: [![Build Status](https://travis-ci.org/Eliassoren/Scru
 
 ### Sikkerhet
 
-Alle databaseklassene bruker PreparedStatement og set-metoder på input-parameterne. Dette forhindrer sql-injections ved at tekst-strengen blir kompilert før den sendes inn som en spørring.
-Cross-Site scripting blir hindret ved bruk av jQuery.
-Bruker må ha brukernavn og passord for å logge inn på webapplikasjonen.
-En token sjekkes regelmessig for å se om brukeren er aktiv, hvis inaktivitet for en hvis periode registreres - logges brukeren ut.
+* Alle databaseklassene bruker PreparedStatement og set-metoder på input-parameterne. Dette forhindrer sql-injections ved at tekst-strengen blir kompilert før den sendes inn som en spørring.
+* Cross-Site scripting blir hindret ved bruk av jQuery.
+* Bruker må ha brukernavn og passord for å logge inn på webapplikasjonen.
+* En token sjekkes regelmessig for å se om brukeren er aktiv, hvis inaktivitet for en hvis periode registreres - logges brukeren ut.
