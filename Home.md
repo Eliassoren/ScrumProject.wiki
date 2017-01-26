@@ -66,7 +66,7 @@ er brukt.
 # Systemdokumentasjon
 
 ### Arkitektur
-![](http://imgur.com/a/bXHOh)
+![](https://i.gyazo.com/afe32c0f40b7f91e1fa26a63634f66ff.png)
 
 ### Prosjektstruktur
 
