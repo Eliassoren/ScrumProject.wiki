@@ -169,7 +169,7 @@ Under prosjektet ble Maven sin mappestruktur benyttet. Under finner du en liste 
 
 ### Databasemodell
 
-![Imgur](http://i.imgur.com/FiyRkKr.png)
+![Imgur](http://i.imgur.com/lmz98sD.png)
 
 ### Dokumentasjon av kildekode
 
