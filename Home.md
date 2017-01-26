@@ -2,7 +2,22 @@
 MinVakt er en webapplikasjon utviklet til Trondheim Kommune. Det er et system med oversikt over vaktlister og tilgjengelighet. Løsningen inneholder også muligheten for å bytte vakter.
 
 # Table of contents
-[Krav](https://github.com/Eliassoren/ScrumProject/wiki#krav)
+### [Krav](https://github.com/Eliassoren/ScrumProject/wiki#krav)
+* [Domenemodell](https://github.com/Eliassoren/ScrumProject/wiki#domenemodell)  
+* [User stories](https://github.com/Eliassoren/ScrumProject/wiki#user-stories)  
+
+### [Brukertester/konseptuelle modeller](https://github.com/Eliassoren/ScrumProject/wiki#brukertesterkonseptuelle-modeller)  
+
+### [Systemdokumentasjon](https://github.com/Eliassoren/ScrumProject/wiki#systemdokumentasjon)  
+* [Arkitektur](https://github.com/Eliassoren/ScrumProject/wiki#arkitektur)  
+* [Prosjektstruktur](https://github.com/Eliassoren/ScrumProject/wiki#prosjektstruktur)  
+* [Klassediagram](https://github.com/Eliassoren/ScrumProject/wiki#klassediagram)  
+* [Server-tjenester](https://github.com/Eliassoren/ScrumProject/wiki#server-tjenester)  
+* [Databasemodell](https://github.com/Eliassoren/ScrumProject/wiki#databasemodell)  
+* [Dokumentasjon av kildekode](https://github.com/Eliassoren/ScrumProject/wiki#dokumentasjon-av-kildekode)  
+* [Installasjon og kjøring](https://github.com/Eliassoren/ScrumProject/wiki#installasjon-og-kj%C3%B8ring)  
+* [Kontinuerlig integrasjon og testing](https://github.com/Eliassoren/ScrumProject/wiki#kontinuerlig-integrasjon-og-testing)  
+* [Sikkerhet](https://github.com/Eliassoren/ScrumProject/wiki#sikkerhet)  
 
 # Krav
 ### Domenemodell
@@ -152,7 +167,7 @@ Under prosjektet ble Maven sin mappestruktur benyttet. Under finner du en liste 
      * **/approveOvertime** - Godkjenner overtid  
      * **/changeover/{shiftId}/{userId}** - Sender en forespørsel om vaktbytte  
 
-### [Databasemodell]
+### Databasemodell
 
 ![Imgur](http://i.imgur.com/xiblj6e.png)
 
