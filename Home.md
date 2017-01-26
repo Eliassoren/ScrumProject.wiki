@@ -1,5 +1,5 @@
 # Introduksjon
-MinVakt er en webapplikasjon utviklet til Trondheim Kommune. Det er et system med oversikt over vaktlister, tilgjengelighet og oversikt. Løsningen inneholder også muligheten for å bytte vakter.
+MinVakt er en webapplikasjon utviklet til Trondheim Kommune. Det er et system med oversikt over vaktlister og tilgjengelighet. Løsningen inneholder også muligheten for å bytte vakter.
 
 
 # Krav
