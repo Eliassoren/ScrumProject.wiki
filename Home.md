@@ -100,30 +100,53 @@ Under prosjektet ble Maven sin mappestruktur benyttet. Under finner du en liste 
 ### [Klassediagram](https://drive.google.com/open?id=0B7y3Ey5oRppKOUN5eWJmUUVSajA)
 
 ### Server-tjenester
-SessionService
-@POST - localhost:8080/MinVakt/html/login.html
-* Innlogging
-* UserService
 
-@GET - localhost:8080/MinVakt/rest/users/{email}
-* Henter ut brukerinformasjon
-@PUT - localhost:8080/MinVakt/rest/users
-* Oppdaterer brukerinformasjon
+LoginService
+* @POST - localhost:8080/MinVakt/rest  
+     * **/login** - Innlogging  
+     * **/lostpassword** - Glemt passord  
+     * **/checktoken** - Sjekker token  
 
-@POST - localhost:8080/MinVakt/rest/users
-* Oppretter en ny bruker
 
-ShiftService
-@GET - localhost:8080/MinVakt/rest/shifts
-* /{shiftId} Henter ut skiftinformasjon om et enkelt skift
-* /{userId} Henter ut skiftinformasjon til en bestemt ansatt
-* /{startTime}/{endTime} Henter ut skiftinformasjon til alle skift i en bestemt periode
+UserService
+* @GET - localhost:8080/MinVakt/rest/users  
+     * **/id/{id}** - Henter ut brukerinformasjon ved hjelp av id  
+     * **/{email}** - Henter ut brukerinformasjon ved hjelp av epost  
+     * **/{startTime}/{endTime}/{userId}** - Henter ut arbeidstimer for en gitt periode  
+     * **/overtime/{userId}/{startTime}/{endTime}** - Henter ut overtidstimer for en gitt periode  
+     * **/availability/{startTime}/{endTime}** - Henter ut tilgjengelige brukere  
+     * **/available/{userId}/{date}** - Sjekker om en bruker allerede har ett skift en bestemt dag  
 
-@PUT - localhost:8080/MinVakt/rest/shifts
-* Oppdaterer skiftinformasjon
+* @PUT - localhost:8080/MinVakt/rest/users  
+     * Oppdaterer brukerinformasjon  
+     * **/delete** - Setter en bruker som inaktiv  
 
-@POST - localhost:8080/MinVakt/rest/shifts
-* Oppretter et nytt skift 
+* @POST - localhost:8080/MinVakt/rest/users
+     * Oppretter en ny bruker  
+     * **/available/{userId}/{start}/{end}** - Setter en bruker som tilgjengelig for en gitt periode  
+     * **/overtime/{from}/{to}** - Setter overtid for en gitt periode  
+
+
+ShiftService  
+* @GET - localhost:8080/MinVakt/rest/shifts  
+     * **/{shiftId}** - Henter ut skiftinformasjon om et enkelt skift  
+     * **/{startTime}/{endTime}/{userId}** - Henter ut skiftinformasjon til en bestemt ansatt for en gitt periode  
+     * **/{startTime}/{endTime}** - Henter ut skiftinformasjon til alle skift i en bestemt periode  
+     * **/tradeable/{startTime}/{endTime}** - Henter ut alle skift som er markert med vaktbytte  
+     * **/tradeable/{startTime}/{endTime}/{userId}** - Henter ut aller skift som er markert for vaktbytte for en bestemt bruker  
+     * **/filter/{userId}/{userCategoryId}** - Filtrerer ut skift ut i fra type ansatt (Sykepleier, assistent, etc.)  
+     * **/changeover** - Henter ut gammel og ny bruker som ønsker å bytte vakt  
+     * **/overtime** - Henter ut alle overtidstimer som må godkjennes  
+
+* @PUT - localhost:8080/MinVakt/rest/shifts  
+     * Oppdaterer skiftinformasjon  
+     * **/approveChange** - Setter et skift som godkjent etter vaktbytte, og endrer skiftinformasjon så det stemmer med ny bruker.  
+
+* @POST - localhost:8080/MinVakt/rest/shifts
+     * Oppretter et nytt skift
+     * **/assign/{shiftId}/{userId}** - Tildeler et skift til en bestemt bruker, hvis bruker ikke har et skift fra før av på den dagen  
+     * **/approveOvertime** - Godkjenner overtid  
+     * **/changeover/{shiftId}/{userId}** - Sender en forespørsel om vaktbytte  
 
 ### [Databasemodell]
 
