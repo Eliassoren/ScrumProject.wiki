@@ -127,7 +127,7 @@ ShiftService
 
 ### [Databasemodell]
 
-[Imgur](http://i.imgur.com/xiblj6e.png)
+![Imgur](http://i.imgur.com/xiblj6e.png)
 
 ### Dokumentasjon av kildekode
 
