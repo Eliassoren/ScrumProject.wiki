@@ -71,13 +71,28 @@ er brukt.
 
 ### Prosjektstruktur
 ![](https://i.gyazo.com/38c4efde93aa2966dd4959db4758f3fb.png)
-Text goes here
+
 
 ![](https://i.gyazo.com/159a0d91cdd11acc7865b735d484d384.png)
-Text goes here
+
 
 ![](https://i.gyazo.com/c8d19e196438e237b245cca411466e85.png)
-Text goes here
+
+**Biblioteker/Rammeverk**
+Maven
+java.util.*
+java.sql.*
+jersey
+junit
+mokito
+mysql-connector
+javax.mail
+jquery
+jquery ui
+glassfish/tomcat
+jax-rs
+
+
 
 ### [Klassediagram](https://drive.google.com/open?id=0B7y3Ey5oRppKOUN5eWJmUUVSajA)
 
