@@ -85,6 +85,7 @@ Under prosjektet ble Maven sin mappestruktur benyttet. Under finner du en liste 
 * jquery ui
 * glassfish/tomcat
 * jax-rs
+
 ![](https://i.gyazo.com/38c4efde93aa2966dd4959db4758f3fb.png)
 
 
