@@ -3,7 +3,8 @@ MinVakt er en webapplikasjon utviklet til Trondheim Kommune. Det er et system me
 
 
 # Krav
-### [Domenemodell](https://drive.google.com/open?id=0B7y3Ey5oRppKck5DNVZvWFB4dGc)
+### Domenemodell
+![](https://i.gyazo.com/f9905e0808935cd5cb63b4cce5161add.png)
 
 ### User stories
 
@@ -69,6 +70,14 @@ er brukt.
 ![](https://i.gyazo.com/afe32c0f40b7f91e1fa26a63634f66ff.png)
 
 ### Prosjektstruktur
+![](https://i.gyazo.com/38c4efde93aa2966dd4959db4758f3fb.png)
+Text goes here
+
+![](https://i.gyazo.com/159a0d91cdd11acc7865b735d484d384.png)
+Text goes here
+
+![](https://i.gyazo.com/c8d19e196438e237b245cca411466e85.png)
+Text goes here
 
 ### [Klassediagram](https://drive.google.com/open?id=0B7y3Ey5oRppKOUN5eWJmUUVSajA)
 
