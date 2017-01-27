@@ -7,9 +7,9 @@ MinVakt er en webapplikasjon utviklet til Trondheim Kommune. Det er et system me
 * [User stories](https://github.com/Eliassoren/ScrumProject/wiki#user-stories)  
 
 ### Brukertester/konseptuelle modeller  
-Brukertesting
+**Brukertesting**
 
-Testplan
+**Testplan**
 
 1.	**Formål med brukertesten**
 Finne ut hvordan brukergrensesnitt oppleves og om funksjonaliteten er brukervennlig.
@@ -23,17 +23,17 @@ Bruker en Laptop og testene finner sted på Teknologibygget på Kalvskinnet
 Testen kjøres individuelt med en estimert tid på 15-20 minutter per test
 6.	**Spørsmål**
 Fra 1 - 6
-1.	Hvordan passet fargene til utseende og i kommuniserende hensikt?
-2.	I hvor stor grad vil du si at navigeringen var enkel?
-3.	Fant du frem/gikk alt som forventet
-4.	Hvor oversiktlig
-5.	I hvor stor grad var feilmeldingene til hjelp?
-6.	 Hvordan passet fargene til utseende og i kommuniserende hensikt?
+* Hvordan passet fargene til utseende og i kommuniserende hensikt?
+* I hvor stor grad vil du si at navigeringen var enkel?
+* Fant du frem/gikk alt som forventet
+* Hvor oversiktlig er kalendervisningen?
+* I hvor stor grad var feilmeldingene til hjelp?
+* Hvordan passet fargene til utseende og i kommuniserende hensikt?
 
 **Testteam**
-1	Elias Brattli Sørensen
-2	Vegard Stenvik
-3	Olof Andreas Bergman
+* Elias Brattli Sørensen
+* Vegard Stenvik
+* Olof Andreas Bergman
 
 **Sammendrag**
 Denne brukertestingen ble gjort som en del av Scrum-prosjektet. Rapporten nedenfor inneholder instruksjoner om hvordan testingen ble gjennomført og hvilke kommentarer og informasjon vi fikk ut av de ulike testene. Testbrukerne var i varierende alder og ikke alle var knyttet til fagfeltet. Dette for å både få logisk og teknisk tilbakemelding samt tanker rundt brukervennlighet fra brukere som ikke har MMI kunnskap. 
