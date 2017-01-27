@@ -58,10 +58,10 @@ Brukeren skal kunne få oversikt over egne vakter, mulighet til å bytte vakt, m
 5.	Se oversikt over vakter
 
 
-Gjennomføring
+**Gjennomføring**
 Brukertesten startet med en kort forklaring om systemet som skal testes og hva slags tilbakemeldinger vi ønsket. Først ble brukeren bedt om å følge en oppgaveliste nevnt i punktet over. Deretter ble brukeren spurt en rekke grunnleggende spørsmål knyttet til brukergrensesnitt til applikasjonen. Vi ønsket at brukeren skulle tenkte høyt slik at vi kunne observere hvordan brukeren resonerer seg frem til valgene. Testen ble gjennomført på en Laptop og svarene ble notert på ark. Sted for testen var Teknologibygget på Kalvskinnet.
 
-Resultater
+**Resultater**
 
 Bruker 1:
 
