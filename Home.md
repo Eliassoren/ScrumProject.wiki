@@ -443,7 +443,7 @@ Under prosjektet ble Maven sin mappestruktur benyttet. Under finner du en liste 
 * Da skal serveren være opp å kjøre og du kan nå bruke nettsiden.
 
 ### Kontinuerlig integrasjon og testing
-#Kontinuerlig integrasjon
+####Kontinuerlig integrasjon
 
 Dette prosjektet er satt opp med kontinuerlig integrasjon gjennom Travis-CI med følgende konfigurasjon:
 
@@ -465,11 +465,274 @@ notifications:
   email: false
 ```
 
+
 ###Status
 Byggeloggen kan sees her: [byggelogg](https://travis-ci.org/Eliassoren/ScrumProject)
 
+#### Testing
+Alle de viktigste metodene som inneholder logikk har blitt testet slik at vi lettere kan fange opp når vi gjør endringer som ikke fungerer eller som forstyrrer andre deler av systemet.
+
 
 Status på siste versjon: [![Build Status](https://travis-ci.org/Eliassoren/ScrumProject.svg?branch=master)](https://travis-ci.org/Eliassoren/ScrumProject)
+
+<h1>Overall Coverage Summary </h1>
+<table class="coverageStats">
+  <tr>
+    <th class="name">Package</th>
+<th class="coverageStat 
+">
+  Class, %
+</th>
+<th class="coverageStat 
+">
+  Method, %
+</th>
+<th class="coverageStat 
+">
+  Line, %
+</th>
+  </tr>
+  <tr>
+    <td class="name">all classes</td>
+<td class="coverageStat">
+  <span class="percent">
+    53.8%
+  </span>
+  <span class="absValue">
+    (14/ 26)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    13.6%
+  </span>
+  <span class="absValue">
+    (34/ 250)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    10.1%
+  </span>
+  <span class="absValue">
+    (167/ 1659)
+  </span>
+</td>
+  </tr>
+</table>
+
+<br/>
+<h2>Coverage Breakdown</h2>
+
+<table class="coverageStats">
+  <tr>
+    <th class="name  sortedAsc
+">
+<a href="index_SORT_BY_NAME_DESC.html">Package</a>    </th>
+<th class="coverageStat 
+">
+  <a href="index_SORT_BY_CLASS.html">Class, %</a>
+</th>
+<th class="coverageStat 
+">
+  <a href="index_SORT_BY_METHOD.html">Method, %</a>
+</th>
+<th class="coverageStat 
+">
+  <a href="index_SORT_BY_LINE.html">Line, %</a>
+</th>
+  </tr>
+  <tr>
+    <td class="name">com.CardiacArray.restService.AuthFilter</td>
+<td class="coverageStat">
+  <span class="percent">
+    33.3%
+  </span>
+  <span class="absValue">
+    (1/ 3)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    25%
+  </span>
+  <span class="absValue">
+    (2/ 8)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    5.4%
+  </span>
+  <span class="absValue">
+    (3/ 56)
+  </span>
+</td>
+  </tr>
+  <tr>
+    <td class="name">com.CardiacArray.restService.Mail</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (1/ 1)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    50%
+  </span>
+  <span class="absValue">
+    (1/ 2)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    36.7%
+  </span>
+  <span class="absValue">
+    (11/ 30)
+  </span>
+</td>
+  </tr>
+  <tr>
+    <td class="name">com.CardiacArray.restService.data</td>
+<td class="coverageStat">
+  <span class="percent">
+    25%
+  </span>
+  <span class="absValue">
+    (2/ 8)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    9.4%
+  </span>
+  <span class="absValue">
+    (12/ 127)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    21.6%
+  </span>
+  <span class="absValue">
+    (55/ 255)
+  </span>
+</td>
+  </tr>
+  <tr>
+    <td class="name">com.CardiacArray.restService.db</a></td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (6/ 6)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    14.6%
+  </span>
+  <span class="absValue">
+    (7/ 48)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    4.2%
+  </span>
+  <span class="absValue">
+    (36/ 864)
+  </span>
+</td>
+  </tr>
+  <tr>
+    <td class="name">com.CardiacArray.restService.rest</td>
+<td class="coverageStat">
+  <span class="percent">
+    80%
+  </span>
+  <span class="absValue">
+    (4/ 5)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    23.5%
+  </span>
+  <span class="absValue">
+    (12/ 51)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    17.3%
+  </span>
+  <span class="absValue">
+    (62/ 358)
+  </span>
+</td>
+  </tr>
+  <tr>
+    <td class="name">com.CardiacArray.templateService</td>
+<td class="coverageStat">
+  <span class="percent">
+    0%
+  </span>
+  <span class="absValue">
+    (0/ 1)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    0%
+  </span>
+  <span class="absValue">
+    (0/ 8)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    0%
+  </span>
+  <span class="absValue">
+    (0/ 33)
+  </span>
+</td>
+  </tr>
+  <tr>
+    <td class="name">com.CardiacArray.templateService.AuthFilter</td>
+<td class="coverageStat">
+  <span class="percent">
+    0%
+  </span>
+  <span class="absValue">
+    (0/ 2)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    0%
+  </span>
+  <span class="absValue">
+    (0/ 6)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    0%
+  </span>
+  <span class="absValue">
+    (0/ 63)
+  </span>
+</td>
+  </tr>
+</table>
+</div>
 
 ### Sikkerhet
 
