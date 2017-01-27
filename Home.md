@@ -7,6 +7,134 @@ MinVakt er en webapplikasjon utviklet til Trondheim Kommune. Det er et system me
 * [User stories](https://github.com/Eliassoren/ScrumProject/wiki#user-stories)  
 
 ### Brukertester/konseptuelle modeller  
+Brukertesting
+
+Testplan
+
+1.	**Formål med brukertesten**
+Finne ut hvordan brukergrensesnitt oppleves og om funksjonaliteten er brukervennlig.
+2.	**Funksjonalitet som skal testes**
+Kalendervisning, ta en ledig vakt, bytte bort en vakt og se oversikt over ledige vakter
+3.	**System som ikke skal testes**
+Legg til og rediger bruker
+4.	**Sted og utstyr**
+Bruker en Laptop og testene finner sted på Teknologibygget på Kalvskinnet
+5.	**Timeplan**
+Testen kjøres individuelt med en estimert tid på 15-20 minutter per test
+6.	**Spørsmål**
+Fra 1 - 6
+1.	Hvordan passet fargene til utseende og i kommuniserende hensikt?
+2.	I hvor stor grad vil du si at navigeringen var enkel?
+3.	Fant du frem/gikk alt som forventet
+4.	Hvor oversiktlig
+5.	I hvor stor grad var feilmeldingene til hjelp?
+6.	 Hvordan passet fargene til utseende og i kommuniserende hensikt?
+
+**Testteam**
+1	Elias Brattli Sørensen
+2	Vegard Stenvik
+3	Olof Andreas Bergman
+
+**Sammendrag**
+Denne brukertestingen ble gjort som en del av Scrum-prosjektet. Rapporten nedenfor inneholder instruksjoner om hvordan testingen ble gjennomført og hvilke kommentarer og informasjon vi fikk ut av de ulike testene. Testbrukerne var i varierende alder og ikke alle var knyttet til fagfeltet. Dette for å både få logisk og teknisk tilbakemelding samt tanker rundt brukervennlighet fra brukere som ikke har MMI kunnskap. 
+
+Brukeren ble vist siden vår med noen oppgaver som de skulle utføre og gi vurdering på noen spørsmål som var knyttet til brukeropplevelsen. Ut ifra testene endret vi på noen ting vi mente var gode og rimelige mangler. Utseende på radiobuttons der vi hadde en uoversiktlig fremstilling ble endret slik at rekkefølgen på teksten knyttet til hver knapp ble riktig og at oversikten over hver dag ble tydelig markert og vaktene bedre sortert. 
+
+En gjennomgående kommentar var mangel på forklarende tekst så det ble tatt grep og flere av sidene fikk en tydeligere tilbakemelding på hva brukeren skulle gjøre.
+
+Resultatene fra brukerne viser at MinVakt har et godt design med enkle måter å navigere mellom sider samt behagelige farger og løsninger. 
+
+
+
+
+
+**Oppgaven**
+Brukeren skal kunne få oversikt over egne vakter, mulighet til å bytte vakt, mulighet til å ta ledige vakter og se en liste over alle vakter. Videre blir det ikke gitt flere instruksjoner slik at slik at vi kan få et inntrykk av hvor intuitivt og oversiktlig brukergrensesnittet er.
+1.	Log in 
+2.	Kalender (Hva forventer du at du kan gjøre på denne siden?)
+3.	Du skal bytte bort en vakt
+4.	Du skal ta en ledig vakt
+5.	Se oversikt over vakter
+
+
+Gjennomføring
+Brukertesten startet med en kort forklaring om systemet som skal testes og hva slags tilbakemeldinger vi ønsket. Først ble brukeren bedt om å følge en oppgaveliste nevnt i punktet over. Deretter ble brukeren spurt en rekke grunnleggende spørsmål knyttet til brukergrensesnitt til applikasjonen. Vi ønsket at brukeren skulle tenkte høyt slik at vi kunne observere hvordan brukeren resonerer seg frem til valgene. Testen ble gjennomført på en Laptop og svarene ble notert på ark. Sted for testen var Teknologibygget på Kalvskinnet.
+
+Resultater
+
+Bruker 1:
+
+Brukeren mente fargene var lite intuitive. Brukeren mener at grønn for” Ta Vakt” kommuniserer at det er lov å gjøre endringer, ettersom at det er en aksepterende farge. En vakt man vil bytte bort var grønn, men burde heller vært rød, da kommuniserer fargen at den” skal bort”.
+
+Brukeren mente samtidig at det var lett å se hva man skulle gjøre og kalenderen var oversiktlig. En kommentar er at fargene kunne vært enda klarere. Skarpere skille mellom hver uke. 
+
+En vakt som har en ansatt har samme farge som de skiftene som ikke har en vakt. Her skulle de ha forskjellige farger. Utheve hvilken dag som er valg og utheve hvor neste plass man skal trykke er hadde gjort systemet mer brukervennlig. 
+På radiobuttons i Ledig vakt vinduet var teksten på feil side av knappet, teksten burde vært foran teksten sånn at det kom tydelig frem hvilken knapp som var til hvilken tekst. 
+
+1.	Hvordan passet fargene til utseende og i kommuniserende hensikt? 4
+2.	I hvor stor grad vil du si at navigeringen var enkel? 6
+3.	Fant du frem/gikk alt som forventet? 5
+4.	Hvor oversiktlig er kalendervisningen? 5
+5.	I hvor stor grad var feilmeldingene til hjelp?2
+6.	Hvordan passet fargene til utseende og i kommuniserende hensikt? 2
+
+
+Bruker 2: 
+Under ta en ledig vakt syntes brukeren at det burde være tydelig hvor det er ledige vakter. Det burde være tydelig om det er en dagvakt, kveldsvakt eller nattvakt som er ledig for ansatt å ta. 
+
+Under ledige vakter kunne det vært et lite symbol istedenfor tekst i kalendervisningen. Dagens system har en rød skrift med antall ledige vakter, men bruker ønsker istedenfor en et symbol. På samme måte som det nå er en oversikt over ledige vakter, ønsker brukeren en oversikt over bytteforespørsel.
+
+Under vinduet for å sette opp nye vakter kommenterte brukeren en søke knapp som ikke hadde noen funksjon. Brukeren ønsket også et synligere grensesnitt slik at det ble lett å se hvilke dager som var merket og hva man kunne gjøre på siden. Et forbedrings forslag fra brukeren sin side var tekstlige forklaringer slik at det var lett å forstå hva som skulle gjøres på siden. En indikator på hvor mange vakter som er laget hver dag og et pluss symbol for å forklare at man kan legge til vakter er andre ting som ble nevnt. 
+
+1.	Hvordan passet fargene til utseende og i kommuniserende hensikt? 6
+2.	I hvor stor grad vil du si at navigeringen var enkel? 4
+3.	Fant du frem/gikk alt som forventet? 4 
+4.	Hvor oversiktlig er kalendervisningen? 5
+5.	I hvor stor grad var feilmeldingene til hjelp? 4
+6.	Hvordan passet fargene til utseende og i kommuniserende hensikt? 5
+
+
+Bruker 3:
+
+Brukeren var særdeles fornøyd med utseende og hvor enkelt design systemet hadde. Kalendervisningen sa brukeren ga en god oversikt over når en ansatt skulle jobbe, og ved bruk av farger på ledig vakter ble det tydelig at det var noe som var interessant for hver ansatt. En logisk kommentar brukeren påpekte var at det gir mer mening å registrere når man ikke er tilgjengelig, enn som systemet er nå der du registrerer alle tidspunkt en ansatt er tilgjengelig.
+
+Feilmeldinger kunne vært enda bedre implementert på alle side unntatt log in slik at det kom tydelig frem hva som var feil. Nå kunne brukeren kun navigere mellom sider via menyen men ønsket å komme seg rundt i systemet på flere måter. Fargekoder kunne vært tydeligere som de ledige vaktene er grønne.
+
+Bruker presiserer at det er gode løsninger for å sette opp vaktlister og liker håndteringen av vaktbytte.
+
+1.	Hvordan passet fargene til utseende og i kommuniserende hensikt? 6
+2.	I hvor stor grad vil du si at navigeringen var enkel? 4
+3.	Fant du frem/gikk alt som forventet? 5
+4.	Hvor oversiktlig er kalendervisningen? 6
+5.	I hvor stor grad var feilmeldingene til hjelp? 4
+6.	 Hvordan passet fargene til utseende og i kommuniserende hensikt? 4
+
+
+Bruker 4: 
+
+Brukeren var gjevt over tilfredsstilt med hvordan designet på nettsiden så ut. Men påpekte noen mangler under gjennomgang av demoen. På kalender visningen hadde en mulighet vært å legge til tekstlig uke istedenfor kun tall i kalenderen slik at det går klart frem hvilken uke det er. I januar begynner det da på uke 1 som lett kan tolkes som noe annet. Knapper istedenfor radiobutton på legge til vakter vinduet hadde i følge brukeren gjort et penere utseende. Ut ifra spørsmålene kommenterte brukere at det var lett å navigere mellom sidene og en oversiktlig meny.
+
+1.	Hvordan passet fargene til utseende og i kommuniserende hensikt? 5
+2.	I hvor stor grad vil du si at navigeringen var enkel? 5
+3.	Fant du frem/gikk alt som forventet? 5
+4.	Hvor oversiktlig er kalendervisningen? 5
+5.	I hvor stor grad var feilmeldingene til hjelp? 4
+6.	 Hvordan passet fargene til utseende og i kommuniserende hensikt? 5
+
+
+**Konklusjon**
+
+Tilbakemelding fra brukere viser at MinVakt har et godt design med enkle måter å navigere mellom sider samt behagelige farger og løsninger. 
+
+Gjennomgående er det mangler på tekstlige beskrivelser. Av brukertestene kom det godt frem at mange av funksjonene hadde blitt tydeligere og enklere å bruke om det var en beskrivelse knyttet til. 
+
+Konklusjonen er at systemet treffer bra på utseende og funksjonalitet. Det var få kommentarer om logiske løsninger som kunne vært annerledes, men det meste gikk på små detaljer som gjør helheten enda bedre. Noen knapper som var misvisende fjernes som for eksempel søke-knapper under legge til vakter vinduet. 
+
+
+
+
+
+
 
 ### Systemdokumentasjon  
 * [Arkitektur](https://github.com/Eliassoren/ScrumProject/wiki#arkitektur)  
