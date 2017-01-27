@@ -24,12 +24,12 @@ Testen kjøres individuelt med en estimert tid på 15-20 minutter per test
 6.	**Spørsmål**
 
 Fra 1 - 6
-* Hvordan passet fargene til utseende og i kommuniserende hensikt? *
-* I hvor stor grad vil du si at navigeringen var enkel? *
-* Fant du frem/gikk alt som forventet *
-* Hvor oversiktlig er kalendervisningen? *
-* I hvor stor grad var feilmeldingene til hjelp? *
-* Hvordan passet fargene til utseende og i kommuniserende hensikt? *
+* Hvordan passet fargene til utseende og i kommuniserende hensikt?
+* I hvor stor grad vil du si at navigeringen var enkel?
+* Fant du frem/gikk alt som forventet
+* Hvor oversiktlig er kalendervisningen?
+* I hvor stor grad var feilmeldingene til hjelp?
+* Hvordan passet fargene til utseende og i kommuniserende hensikt?
 
 **Testteam**
 * Elias Brattli Sørensen
