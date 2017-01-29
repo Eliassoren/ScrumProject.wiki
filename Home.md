@@ -366,6 +366,8 @@ Under prosjektet ble Maven sin mappestruktur benyttet. Under finner du en liste 
 
 ### [Klassediagram](https://drive.google.com/open?id=0B7y3Ey5oRppKOUN5eWJmUUVSajA)
 
+Klassediagram er tilgjengelig her: https://eliassoren.github.io/ScrumProject/Klassediagram.html
+
 ### Server-tjenester
 
 **LoginService**  
