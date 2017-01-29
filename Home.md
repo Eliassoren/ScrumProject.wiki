@@ -208,125 +208,125 @@ Og så er det opp til Administrasjonen til å godkjenne byttet
 
 **Sprint 2**
 
-**Som bruker** 
-**Ønsker jeg å ta en ledig vakt**
-**Slik at det ikke er manglende vakter på jobb**
-Scenario: Velge en ledig vakt og sette seg som tilgjengelig for aktuelle vakten
-Gitt at jeg har en bruker registrert i systemet 
-Og at det er ledige vakter som passer min stilling
-Når jeg trykker på ledige vakter 
-Så skal det være en liste med oversikt over ledige vakter som passer min stilling
-Og en mulighet til å sette meg opp på disse
+**Som bruker**   
+**Ønsker jeg å ta en ledig vakt**  
+**Slik at det ikke er manglende vakter på jobb**    
+Scenario: Velge en ledig vakt og sette seg som tilgjengelig for aktuelle vakten  
+Gitt at jeg har en bruker registrert i systemet   
+Og at det er ledige vakter som passer min stilling  
+Når jeg trykker på ledige vakter   
+Så skal det være en liste med oversikt over ledige vakter som passer min stilling  
+Og en mulighet til å sette meg opp på disse  
 
-**Som bruker** 
-**Ønsker jeg å sette meg som tilgjenglig**
-**Slik at administrasjonen kan sette meg opp på vakter ved behov**
-Scenario: Sette ulike datoer og tider som tilgjengelig for jobb
-Gitt at jeg ønsker å bli satt opp disse datoene
-Når jeg trykke på oversikten over tilgjenglighet
-Så skal jeg velge dager og tidspunkt 
-Og få et vindu for å bekrefte at jeg har satt meg som tilgjenglig
+**Som bruker**   
+**Ønsker jeg å sette meg som tilgjengelig**  
+**Slik at administrasjonen kan sette meg opp på vakter ved behov**  
+Scenario: Sette ulike datoer og tider som tilgjengelig for jobb  
+Gitt at jeg ønsker å bli satt opp disse datoene  
+Når jeg trykke på oversikten over tilgjengelighet  
+Så skal jeg velge dager og tidspunkt   
+Og få et vindu for å bekrefte at jeg har satt meg som tilgjengelig  
 
-**Som admin** 
-**Ønsker jeg å registrere ny bruker**
-**Slik at nye ansatte kan få bruker i systemet**
-Scenario: Lage en ny bruker
-Gitt at brukeren ikke har bruker fra før
-Når jeg trykker på ny bruker 
-Så vil jeg komme til et vindu der jeg skriver inn nødvendig informasjon
-Og får en tilbakemelding på at brukeren er opprettet
+**Som admin**   
+**Ønsker jeg å registrere ny bruker**  
+**Slik at nye ansatte kan få bruker i systemet**  
+Scenario: Lage en ny bruker  
+Gitt at brukeren ikke har bruker fra før  
+Når jeg trykker på ny bruker   
+Så vil jeg komme til et vindu der jeg skriver inn nødvendig informasjon  
+Og får en tilbakemelding på at brukeren er opprettet  
 
-**Som admin** 
-**Ønsker jeg å sette opp ny turnus**
-**Slik at alle vakter blir fordelt til ansatte**
-Scenario: Fordele vakter til ansatte
-Gitt at det er behov for nytt oppsett av vakter
-Når jeg trykker inn på vinduet for å sette opp turnus
-Så velger jeg hvilken bruker som skal jobbe hvilke dager og tidspunkt
-Og så får en melding om at turnus er satt opp riktig 
+**Som admin**   
+**Ønsker jeg å sette opp ny turnus**  
+**Slik at alle vakter blir fordelt til ansatte**  
+Scenario: Fordele vakter til ansatte  
+Gitt at det er behov for nytt oppsett av vakter  
+Når jeg trykker inn på vinduet for å sette opp turnus  
+Så velger jeg hvilken bruker som skal jobbe hvilke dager og tidspunkt  
+Og så får en melding om at turnus er satt opp riktig   
 
-**Som admin** 
-**Ønsker jeg å endre en vaktliste**
-**Slik at den blir riktig for ansatte** 
-Scenario: Ønsker å endre vaktlisten
-Gitt at vaktlisten er feil, og må endres
-Når jeg er inne i vaktliste oppsettet kan jeg trykke på en vakt 
-Så blir det mulig å endre den vakten
+**Som admin**   
+**Ønsker jeg å endre en vaktliste**  
+**Slik at den blir riktig for ansatte**   
+Scenario: Ønsker å endre vaktlisten  
+Gitt at vaktlisten er feil, og må endres  
+Når jeg er inne i vaktliste oppsettet kan jeg trykke på en vakt   
+Så blir det mulig å endre den vakten  
 
-**Som admin** 
-**Ønsker jeg å endre en bruker**
-**Slik at bruker til enhver tid har riktig informasjon**
-Scenario: Ønsker å endre på en bruker
-Gitt at brukeren trenger å endre på eksisterende informasjon
-Når jeg har listen over alle ansatte kan jeg velge en bruker og endre informasjon
-Så blir det bekreftet når endringene er gjort
+**Som admin**   
+**Ønsker jeg å endre en bruker**  
+**Slik at bruker til enhver tid har riktig informasjon**  
+Scenario: Ønsker å endre på en bruker  
+Gitt at brukeren trenger å endre på eksisterende informasjon  
+Når jeg har listen over alle ansatte kan jeg velge en bruker og endre informasjon  
+Så blir det bekreftet når endringene er gjort  
 
-**Som admin** 
-**Ønsker jeg å godkjenne et vaktbytte**
-**Slik at den som har tatt en vakt blir godkjent for jobb**
-Scenario: Ønsker å godkjenne et vaktbytte
-Gitt at en ansatt har satt vakt som ledig
-Og en annen ansatt har sagt seg villig til å jobbe den vakten
-Når jeg er inne på administrasjons-siden
-Så velger jeg vaktbytte
-Og får der en liste over alle bytter som er til godkjenning, og der godkjenner en og en
+**Som admin**   
+**Ønsker jeg å godkjenne et vaktbytte**  
+**Slik at den som har tatt en vakt blir godkjent for jobb**  
+Scenario: Ønsker å godkjenne et vaktbytte  
+Gitt at en ansatt har satt vakt som ledig  
+Og en annen ansatt har sagt seg villig til å jobbe den vakten  
+Når jeg er inne på administrasjons-siden  
+Så velger jeg vaktbytte  
+Og får der en liste over alle bytter som er til godkjenning, og der godkjenner en og en  
 
-**Som bruker** 
-**Ønsker jeg å sende inn vaktliste automatisk**
-**Slik at lønnsavdelingen kan regne ut lønn**
-Scenario: Ønsker jeg å sende inn oversikt over forrige måneds vakter
-Gitt at vakter er korrekt registrert
-Når det kommer på en forhåndsbestemt dato
-Så blir vaktlistene lukket 
-Og listene blir automatisk sendt videre
+**Som bruker**   
+**Ønsker jeg å sende inn vaktliste automatisk**  
+**Slik at lønnsavdelingen kan regne ut lønn**  
+Scenario: Ønsker jeg å sende inn oversikt over forrige måneds vakter  
+Gitt at vakter er korrekt registrert  
+Når det kommer på en forhåndsbestemt dato  
+Så blir vaktlistene lukket   
+Og listene blir automatisk sendt videre  
 
-**Som bruker** 
-**Ønsker jeg å endre brukerinfo**
-**Slik at bruker til enhver tid har riktig informasjon**
-Scenario: Ønsker å endre brukerinfo
-Gitt at jeg har feil informasjon
-Når jeg går inn på min egen profil
-Så velger jeg å endre informasjon
-Og skriver inn ny informasjon
+**Som bruker**   
+**Ønsker jeg å endre brukerinfo**  
+**Slik at bruker til enhver tid har riktig informasjon**  
+Scenario: Ønsker å endre brukerinfo  
+Gitt at jeg har feil informasjon  
+Når jeg går inn på min egen profil  
+Så velger jeg å endre informasjon  
+Og skriver inn ny informasjon  
 
-**Som bruker** 
-**Ønsker jeg å ha oversikt over de ansatte**
-**Slik at jeg kan finne informasjon jeg trenger**
-Scenario: Ønsker oversikt over alle ansatte med informasjon
-Gitt at jeg er en bruker
-Når jeg trykker på alle ansatte 
-Så vil jeg få opp en liste
-Og trykker jeg på en ansatt vil jeg få opp en oversikt med kontaktinfo
+**Som bruker**   
+**Ønsker jeg å ha oversikt over de ansatte**  
+**Slik at jeg kan finne informasjon jeg trenger**  
+Scenario: Ønsker oversikt over alle ansatte med informasjon  
+Gitt at jeg er en bruker  
+Når jeg trykker på alle ansatte   
+Så vil jeg få opp en liste  
+Og trykker jeg på en ansatt vil jeg få opp en oversikt med kontaktinfo  
 
-**Som admin** 
-**Ønsker jeg å godkjenne overtid**
-**Slik at det blir lagt inn i timelister**
-Scenario: Ønsker å godkjenne overtid
-Gitt at en bruker har registrert overtid
-Når jeg er inne på administrasjonssiden 
-Så velger jeg overtid, der jeg får en oversikt over ansatte som har jobbet overtid
-Og velger hvilke jeg skal godkjenne
+**Som admin**   
+**Ønsker jeg å godkjenne overtid**  
+**Slik at det blir lagt inn i timelister**  
+Scenario: Ønsker å godkjenne overtid  
+Gitt at en bruker har registrert overtid  
+Når jeg er inne på administrasjonssiden   
+Så velger jeg overtid, der jeg får en oversikt over ansatte som har jobbet overtid  
+Og velger hvilke jeg skal godkjenne  
 
-**Som bruker** 
-**Ønsker jeg å registrere overtid**
-**Slik at jeg får riktig lønn etter timer arbeid**
-Scenario: Ønsker å registrere overtid
-Gitt at jeg har jobbet mer enn 37,5 timer eller mer enn 8 timer på en dag
-Når jeg har jobbet overtid
-Så klikker jeg vaktlisten, trykker på en vakt
-Og derfra registrerer antall timer overtid
-
-
+**Som bruker**   
+**Ønsker jeg å registrere overtid**  
+**Slik at jeg får riktig lønn etter timer arbeid**  
+Scenario: Ønsker å registrere overtid  
+Gitt at jeg har jobbet mer enn 37,5 timer eller mer enn 8 timer på en dag  
+Når jeg har jobbet overtid  
+Så klikker jeg vaktlisten, trykker på en vakt  
+Og derfra registrerer antall timer overtid  
 
 
-**Som admin** 
-**Ønsker jeg å registrere fravær**
-**Slik at timelistene blir riktig**
-Scenario: Ønsker å registrere fravær for en tidsperiode
-Gitt at jeg ikke møter til en oppsatt vakt eller ikke fullfører en vakt
-Når jeg har fravær
-Så klikker jeg på den aktuelle vakten i vaktliste vinduet
-Og registrerer fravær
+
+
+**Som admin**   
+**Ønsker jeg å registrere fravær**  
+**Slik at timelistene blir riktig**  
+Scenario: Ønsker å registrere fravær for en tidsperiode  
+Gitt at jeg ikke møter til en oppsatt vakt eller ikke fullfører en vakt  
+Når jeg har fravær  
+Så klikker jeg på den aktuelle vakten i vaktliste vinduet  
+Og registrerer fravær  
 
 
 
