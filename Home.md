@@ -130,23 +130,7 @@ Tilbakemelding fra brukere viser at MinVakt har et godt design med enkle måter 
 Gjennomgående er det mangler på tekstlige beskrivelser. Av brukertestene kom det godt frem at mange av funksjonene hadde blitt tydeligere og enklere å bruke om det var en beskrivelse knyttet til. 
 
 Konklusjonen er at systemet treffer bra på utseende og funksjonalitet. Det var få kommentarer om logiske løsninger som kunne vært annerledes, men det meste gikk på små detaljer som gjør helheten enda bedre. Noen knapper som var misvisende fjernes som for eksempel søke-knapper under legge til vakter vinduet. 
-
-
-
-
-
-
-
-### Systemdokumentasjon  
-* [Arkitektur](https://github.com/Eliassoren/ScrumProject/wiki#arkitektur)  
-* [Prosjektstruktur](https://github.com/Eliassoren/ScrumProject/wiki#prosjektstruktur)  
-* [Klassediagram](https://github.com/Eliassoren/ScrumProject/wiki#klassediagram)  
-* [Server-tjenester](https://github.com/Eliassoren/ScrumProject/wiki#server-tjenester)  
-* [Databasemodell](https://github.com/Eliassoren/ScrumProject/wiki#databasemodell)  
-* [Dokumentasjon av kildekode](https://github.com/Eliassoren/ScrumProject/wiki#dokumentasjon-av-kildekode)  
-* [Installasjon og kjøring](https://github.com/Eliassoren/ScrumProject/wiki#installasjon-og-kj%C3%B8ring)  
-* [Kontinuerlig integrasjon og testing](https://github.com/Eliassoren/ScrumProject/wiki#kontinuerlig-integrasjon-og-testing)  
-* [Sikkerhet](https://github.com/Eliassoren/ScrumProject/wiki#sikkerhet)  
+ 
 
 # Krav
 ### Domenemodell
@@ -385,10 +369,13 @@ Under prosjektet ble Maven sin mappestruktur benyttet. Under finner du en liste 
 * @GET - localhost:8080/MinVakt/rest/users  
      * **/id/{id}** - Henter ut brukerinformasjon ved hjelp av id  
      * **/{email}** - Henter ut brukerinformasjon ved hjelp av epost  
+     * **/all** - Henter ut alle brukere  
      * **/{startTime}/{endTime}/{userId}** - Henter ut arbeidstimer for en gitt periode  
      * **/overtime/{userId}/{startTime}/{endTime}** - Henter ut overtidstimer for en gitt periode  
      * **/availability/{startTime}/{endTime}** - Henter ut tilgjengelige brukere  
      * **/available/{userId}/{date}** - Sjekker om en bruker allerede har ett skift en bestemt dag  
+     * **/hours/{startTime}/{endTime}/{userId}** - Regner ut antall timer for en gitt  
+     * **/absence/get/{startTime}/{endTime}** - Henter ut fravær for en gitt periode   
 
 * @PUT - localhost:8080/MinVakt/rest/users  
      * Oppdaterer brukerinformasjon  
@@ -398,6 +385,7 @@ Under prosjektet ble Maven sin mappestruktur benyttet. Under finner du en liste 
      * Oppretter en ny bruker  
      * **/available/{userId}/{start}/{end}** - Setter en bruker som tilgjengelig for en gitt periode  
      * **/overtime/{from}/{to}** - Setter overtid for en gitt periode  
+     * **/absence/set/{userId}/{startTime}/{endTime}** - Setter fravær for en gitt periode  
 
 
 
@@ -411,16 +399,27 @@ Under prosjektet ble Maven sin mappestruktur benyttet. Under finner du en liste 
      * **/filter/{userId}/{userCategoryId}** - Filtrerer ut skift ut i fra type ansatt (Sykepleier, assistent, etc.)  
      * **/changeover** - Henter ut gammel og ny bruker som ønsker å bytte vakt  
      * **/overtime** - Henter ut alle overtidstimer som må godkjennes  
+     * **/filter/{userId}/{userCategoryId}** - Filtrerer ut skift ut i fra type ansatt (Sykepleier, assistent, etc.)   
+     * **/changeover** - Henter ut gammel og ny bruker som ønsker å bytte vakt  
+     * **/overtime** - Henter ut alle overtidstimer som må godkjennes  
+     * **/missingnurse/{startTime}/{endTime}** - Henter ut antall sykepleier som mangler på et skift for en gitt periode  
+     * **/missinghealthworker/{startTime}/{endTime}** - Henter ut antall helsefagarbeidere som mangler på et skift for en gitt periode   
 
 * @PUT - localhost:8080/MinVakt/rest/shifts  
      * Oppdaterer skiftinformasjon  
      * **/approveChange** - Setter et skift som godkjent etter vaktbytte, og endrer skiftinformasjon så det stemmer med ny bruker.  
+     * **/approveOvertime** - Godkjenner overtid på et skift  
 
 * @POST - localhost:8080/MinVakt/rest/shifts
      * Oppretter et nytt skift
      * **/assign/{shiftId}/{userId}** - Tildeler et skift til en bestemt bruker, hvis bruker ikke har et skift fra før av på den dagen  
      * **/approveOvertime** - Godkjenner overtid  
      * **/changeover/{shiftId}/{userId}** - Sender en forespørsel om vaktbytte  
+
+* @DELETE - localhost:8080/MinVakt/rest/shifts  
+     * Sletter et skift fra godkjent databasen  
+     * **/rejectOvertime** - Underkjenner overtid på et skift  
+     * **/delete** - Sletter et skift fra godkjent databasen som har vaktbytte forespørsel
 
 ### Databasemodell
 
