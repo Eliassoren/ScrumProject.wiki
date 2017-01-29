@@ -6,6 +6,9 @@ MinVakt er en webapplikasjon utviklet til helsevesenet i Trondheim Kommune. Det 
 * [Domenemodell](https://github.com/Eliassoren/ScrumProject/wiki#domenemodell)  
 * [User stories](https://github.com/Eliassoren/ScrumProject/wiki#user-stories)  
 
+### Brukertester  
+* [Brukertesting](https://github.com/Eliassoren/ScrumProject/wiki#brukertesting)
+
 ### Systemdokumentasjon  
 * [Arkitektur](https://github.com/Eliassoren/ScrumProject/wiki#arkitektur)  
 * [Prosjektstruktur](https://github.com/Eliassoren/ScrumProject/wiki#prosjektstruktur)  
