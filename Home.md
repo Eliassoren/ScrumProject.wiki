@@ -354,6 +354,7 @@ Under prosjektet ble Maven sin mappestruktur benyttet. Under finner du en liste 
 * javax.mail
 * jquery
 * jquery ui
+* moment.js
 * glassfish/tomcat
 * jax-rs
 
