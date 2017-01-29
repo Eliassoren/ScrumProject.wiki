@@ -439,6 +439,9 @@ Klassediagram er tilgjengelig her: https://eliassoren.github.io/ScrumProject/Kla
 ![Imgur](http://i.imgur.com/lmz98sD.png)
 
 ### Dokumentasjon av kildekode
+Kildekoden har dokumentasjon tilgjengelig her:
+* [JAVADOC](https://eliassoren.github.io/ScrumProject/)
+
 
 ### Installasjon og kjøring
 
