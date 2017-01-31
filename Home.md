@@ -456,7 +456,7 @@ Kildekoden har dokumentasjon tilgjengelig her:
 * Etter at mappa har blitt klonet/nedlastet skriv inn kommandoen `cd ScrumProject/Minvakt` i komandoskallet
 * Skriv inn `mvn tomcat:run` i komandoskallet.
 * Hvis alt gikk bra skal du få en del tekst, der siste linje viser `INFO: Starting Coyote HTTP/1.1 on http-8080`
-* Da skal serveren være opp å kjøre og du kan nå bruke nettsiden.
+* Da skal serveren være opp å kjøre og du kan nå bruke nettsiden på localhost:8080/MinVakt/site
 
 ### Kontinuerlig integrasjon og testing
 ####Kontinuerlig integrasjon
